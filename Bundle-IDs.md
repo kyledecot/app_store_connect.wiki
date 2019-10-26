@@ -3,7 +3,7 @@
 ```ruby
 app_store_connect = AppStoreConnect::Client.new
 
-app_store_connect.bundle_ids # => { "data" => [] }
+app_store_connect.bundle_ids # => { :data => [] }
 ```
 
 ### Deleting
